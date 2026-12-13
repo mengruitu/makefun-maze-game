@@ -1,0 +1,39 @@
+:root {
+  color-scheme: dark;
+  background: #080d14;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 42%, #18222d 0%, #0d141d 48%, #070b11 100%);
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+.stage {
+  width: min(100vw, calc(100vh * 1.7777778));
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #090f17;
+  box-shadow: 0 20px 90px rgba(0, 0, 0, 0.6);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: auto;
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1119">
+  <title>Lantern Deep</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="stage" aria-label="Lantern Deep maze game">
+    <canvas id="game" width="1280" height="720" aria-label="Lantern Deep game canvas"></canvas>
+  </main>
+  <script>
+    window.LANTERN_SHOT = new URLSearchParams(window.location.search).get("shot") || "";
+  </script>
+  <script src="./game.js" defer></script>
+</body>
+</html>
